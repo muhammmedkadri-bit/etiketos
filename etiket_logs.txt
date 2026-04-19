@@ -1,0 +1,34 @@
+2026-04-19 21:45:30,989 - INFO - (etiket_programi.py:33) - ***********************************
+2026-04-19 21:45:30,989 - INFO - (etiket_programi.py:34) - EtiketApp Hata Kayıt Sistemi Başlatıldı.
+2026-04-19 21:45:30,990 - INFO - (etiket_programi.py:35) - Log dosyası: C:\Users\Tan\Desktop\Etiketos\etiket_logs.txt
+2026-04-19 21:45:30,990 - INFO - (etiket_programi.py:36) - ***********************************
+2026-04-19 21:45:30,990 - INFO - (etiket_programi.py:46) - Ana program (__main__) çalıştırıldı.
+2026-04-19 21:45:30,990 - INFO - (etiket_programi.py:54) - Windows DPI ayarı yapıldı.
+2026-04-19 21:45:30,990 - INFO - (etiket_programi.py:59) - EtiketApp() sınıfı başlatılıyor...
+2026-04-19 21:45:31,508 - INFO - (ui_main.py:16) - EtiketApp __init__ başladı.
+2026-04-19 21:45:31,508 - DEBUG - (ui_main.py:20) - Ana dizin: C:\Users\Tan\Desktop\Etiketos
+2026-04-19 21:45:31,508 - INFO - (services.py:54) - DatabaseService __init__ başladı.
+2026-04-19 21:45:31,510 - INFO - (services.py:82) - Veritabanı (musteriler ve ayarlar) başarıyla kuruldu/kontrol edildi: C:\Users\Tan\Desktop\Etiketos\veritabani.db
+2026-04-19 21:45:31,510 - INFO - (ui_main.py:26) - DatabaseService başarıyla başlatıldı.
+2026-04-19 21:45:31,510 - INFO - (services.py:215) - PdfService __init__ başladı.
+2026-04-19 21:45:31,510 - DEBUG - (services.py:192) - Ayar okunuyor: custom_bg_path
+2026-04-19 21:45:31,511 - DEBUG - (services.py:200) - Ayar bulundu: custom_bg_path = 
+2026-04-19 21:45:31,511 - DEBUG - (services.py:192) - Ayar okunuyor: custom_qr_path
+2026-04-19 21:45:31,511 - DEBUG - (services.py:200) - Ayar bulundu: custom_qr_path = 
+2026-04-19 21:45:31,511 - DEBUG - (services.py:244) - Kullanılacak Arka Plan: C:\Users\Tan\Desktop\Etiketos\arka_plan.png
+2026-04-19 21:45:31,511 - DEBUG - (services.py:245) - Kullanılacak QR Kod: C:\Users\Tan\Desktop\Etiketos\WhatsApp.png
+2026-04-19 21:45:31,511 - DEBUG - (services.py:286) - Fontlar kaydediliyor...
+2026-04-19 21:45:31,551 - WARNING - (services.py:321) - Oswald-Bold fontu bulunamadı. Arial-Bold kullanılacak.
+2026-04-19 21:45:31,552 - INFO - (services.py:325) - PDF fontları kaydedildi. Ana font: Arial-Bold
+2026-04-19 21:45:31,552 - INFO - (ui_main.py:29) - PdfService başarıyla başlatıldı.
+2026-04-19 21:45:31,552 - DEBUG - (ui_main.py:41) - Pencere ayarları yapıldı.
+2026-04-19 21:45:31,552 - DEBUG - (ui_main.py:55) - create_widgets() fonksiyonu başladı.
+2026-04-19 21:45:31,667 - DEBUG - (ui_main.py:194) - create_widgets() fonksiyonu bitti.
+2026-04-19 21:45:31,667 - INFO - (ui_main.py:442) - Müşteri listesi placeholder'ı ayarlandı.
+2026-04-19 21:45:31,667 - INFO - (ui_main.py:372) - Yazıcı listesi yenileniyor...
+2026-04-19 21:45:31,667 - DEBUG - (services.py:257) - get_printer_list() çağrıldı.
+2026-04-19 21:45:31,668 - DEBUG - (services.py:262) - Bulunan yazıcılar: ['tpm', 'OneNote (Desktop)', 'Microsoft XPS Document Writer', 'Microsoft Print to PDF', 'HP LaserJet Professional M1212nf MFP', 'Hewal Yazıcı', 'Fax', 'Etiket Yazıcı', 'AnyDesk Printer']
+2026-04-19 21:45:31,668 - DEBUG - (services.py:272) - get_default_printer() çağrıldı.
+2026-04-19 21:45:31,668 - DEBUG - (services.py:276) - Varsayılan yazıcı: Etiket Yazıcı
+2026-04-19 21:45:31,669 - INFO - (ui_main.py:383) - Yazıcı listesi ComboBox'a yüklendi.
+2026-04-19 21:45:31,669 - INFO - (ui_main.py:52) - Arayüz kurulumu ve veri yükleme tamamlandı.
